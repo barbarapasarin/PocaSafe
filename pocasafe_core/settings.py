@@ -131,6 +131,7 @@ LOGOUT_REDIRECT_URL = 'item_list'
 
 # MercadoPago y URLs de Retorno
 MERCADOPAGO_ACCESS_TOKEN = os.environ.get('MERCADOPAGO_ACCESS_TOKEN', '')
+MERCADOPAGO_SANDBOX = True
 
 SITE_URL = os.environ.get('SITE_URL', 'https://pocasafe.onrender.com')
 
